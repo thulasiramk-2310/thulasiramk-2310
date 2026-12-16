@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 12" width="1000" height="12">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#e3e6eb" stop-opacity="0"/><stop offset=".15" stop-color="#e3e6eb"/><stop offset=".85" stop-color="#e3e6eb"/><stop offset="1" stop-color="#e3e6eb" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glint" x1="0" x2="1"><stop offset="0" stop-color="#0e8a5f" stop-opacity="0"/><stop offset=".5" stop-color="#0e8a5f"/><stop offset="1" stop-color="#0e8a5f" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect y="5" width="1000" height="2" rx="1" fill="url(#fade)"/>
+  <rect y="4.5" width="220" height="3" rx="1.5" fill="url(#glint)">
+    <animate attributeName="x" from="-240" to="1020" dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+  </rect>
+</svg>
