@@ -35,7 +35,6 @@
         stroke-dashoffset: -12;
         animation: aws-curve-ani-2 5s linear infinite;
       }  
-          @media (prefers-color-scheme: dark) { #aws-curve-mask-1, #aws-curve-mask-2 { stroke: #e6edf3; } }
     </style>
     <mask id="aws-curve-mask1">
       <path fill="white" d="M21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607z" />

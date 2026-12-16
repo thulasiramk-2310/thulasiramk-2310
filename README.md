@@ -57,11 +57,11 @@ Always learning. Always building.</strong>
 <br>C++
 </td>
 <td align="center" width="96">
-<img src="assets/icons/aws-icon.svg" width="48" height="48" alt="AWS" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/aws-icon-dark.svg"><img src="assets/icons/aws-icon.svg" width="48" height="48" alt="AWS" /></picture>
 <br>AWS
 </td>
 <td align="center" width="96">
-<img src="assets/icons/github-icon.svg" width="48" height="48" alt="GitHub" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-icon-dark.svg"><img src="assets/icons/github-icon.svg" width="48" height="48" alt="GitHub" /></picture>
 <br>GitHub
 </td>
 <td align="center" width="96">
