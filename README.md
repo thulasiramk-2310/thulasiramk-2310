@@ -33,46 +33,46 @@ Always learning. Always building.</strong>
 <table align="center">
 <tr>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
 <br>React
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
 <br>JavaScript
 
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
 <br>C++
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
 <br>AWS
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
 <br>GitHub
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" />
 <br>Python
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
 <br>Docker
 </td>
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
 <br>TypeScript
 </td>
 </tr>
 <tr>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
 <br>MySQL
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
 <br>Java
 </td>
 <td align="center" width="96">
@@ -106,7 +106,7 @@ Always learning. Always building.</strong>
 <br>Bash
 </td>
 <td align="center" width="96">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/e0d299f2-767c-4c21-bd49-90f2a19f1a78" width="48" height="48" alt="C" />
+<img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
 <br>C
 </td>
 <td align="center" width="96">
@@ -144,7 +144,7 @@ Always learning. Always building.</strong>
 
 <p align="center">
 
-<img height="160" src="https://streak-stats.vercel.app/?user=thulasiramk-2310&theme=tokyonight&hide_border=true" />
+<img height="160" src="https://streak-stats.demolab.com/?user=thulasiramk-2310&theme=tokyonight&hide_border=true" />
 
 </p
 
@@ -172,8 +172,7 @@ Always learning. Always building.</strong>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000" alt="blue line divider" />
 
 ### Projects
-- [Nizho OS](https://github.com/nizho-os): a desktop Linux with privacy settings on by default, on an immutable (bootc) base. Developer preview. Website: https://nizho-os.github.io/nizho/
-- [Archon](https://github.com/nizho-os/archon): an AUR-aware package manager for Arch Linux.
+- [Nizho OS](https://github.com/nizho-os): a desktop Linux with privacy settings on by default, on an immutable (bootc) base. Developer preview. Website: https://nizho-os.github.io/nizhoweb/
 
 <!-- Section Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000" alt="blue line divider" />
