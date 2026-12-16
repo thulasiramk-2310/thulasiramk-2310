@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -24 288 288" id="kotlin-icon">
+  <style>
+    @keyframes kotlin-float {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      25% { transform: translateY(-6%) rotate(-6deg) scale(1.04); }
+      50% { transform: translateY(0) rotate(0deg) scale(1); }
+      75% { transform: translateY(-3%) rotate(5deg) scale(1.02); }
+    }
+    .kotlin-move { transform-origin: 50% 60%; transform-box: fill-box; animation: kotlin-float 3.2s ease-in-out 1.40s infinite; }
+  </style>
+  <g class="kotlin-move">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M218 218H38V38H218L128 128L218 218Z" fill="url(#paint0_linear_7_120)"/>
+<defs>
+<linearGradient id="paint0_linear_7_120" x1="218" y1="38" x2="38" y2="218" gradientUnits="userSpaceOnUse">
+<stop offset="0.00343514" stop-color="#E44857"/>
+<stop offset="0.4689" stop-color="#C711E1"/>
+<stop offset="1" stop-color="#7F52FF"/>
+</linearGradient>
+</defs>
+</g>
+</svg>

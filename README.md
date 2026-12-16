@@ -33,50 +33,50 @@ Always learning. Always building.</strong>
 <table align="center">
 <tr>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+<img src="assets/icons/react-icon.svg" width="48" height="48" alt="React" />
 <br>React
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+<img src="assets/icons/js-icon.svg" width="48" height="48" alt="JavaScript" />
 <br>JavaScript
 
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
+<img src="assets/icons/cpp-icon.svg" width="48" height="48" alt="C++" />
 <br>C++
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
+<img src="assets/icons/aws-icon.svg" width="48" height="48" alt="AWS" />
 <br>AWS
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+<img src="assets/icons/github-icon.svg" width="48" height="48" alt="GitHub" />
 <br>GitHub
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" />
+<img src="assets/icons/python-icon.svg" width="48" height="48" alt="Python" />
 <br>Python
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
+<img src="assets/icons/docker-icon.svg" width="48" height="48" alt="Docker" />
 <br>Docker
 </td>
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
+<img src="assets/icons/ts-icon.svg" width="48" height="48" alt="TypeScript" />
 <br>TypeScript
 </td>
 </tr>
 <tr>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+<img src="assets/icons/mysql-icon.svg" width="48" height="48" alt="MySQL" />
 <br>MySQL
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
+<img src="assets/icons/java-icon.svg" width="48" height="48" alt="Java" />
 <br>Java
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
+<img src="assets/icons/mongodb-icon.svg" width="48" height="48" alt="MongoDB" />
 <br>MongoDB
 </td>
 <td align="center" width="96">
@@ -84,7 +84,7 @@ Always learning. Always building.</strong>
 <br>Node.js
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=golang" width="48" height="48" alt="Golang" />
+<img src="assets/icons/golang-icon.svg" width="48" height="48" alt="Golang" />
 <br>Golang
 </td>
 <td align="center" width="96">
@@ -92,7 +92,7 @@ Always learning. Always building.</strong>
 <br>Git
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" />
+<img src="assets/icons/rust-icon.svg" width="48" height="48" alt="Rust" />
 <br>Rust
 </td>
 <td align="center" width="96">
@@ -102,19 +102,19 @@ Always learning. Always building.</strong>
 </tr>
 <tr>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" />
+<img src="assets/icons/bash-icon.svg" width="48" height="48" alt="Bash" />
 <br>Bash
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
+<img src="assets/icons/c-icon.svg" width="48" height="48" alt="C" />
 <br>C
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="kotlin" />
+<img src="assets/icons/kotlin-icon.svg" width="48" height="48" alt="kotlin" />
 <br>Kotlin
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="npm" />
+<img src="assets/icons/npm-icon.svg" width="48" height="48" alt="npm" />
 <br>NPM
 </td>
 <td align="center" width="96">
@@ -122,7 +122,7 @@ Always learning. Always building.</strong>
 <br>Web3.js
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+<img src="assets/icons/linux-icon.svg" width="48" height="48" alt="Linux" />
 <br>Linux
 </td>
 <td align="center" width="96">
@@ -130,7 +130,7 @@ Always learning. Always building.</strong>
 <br>VS Code
 </td>
 <td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
+<img src="assets/icons/postman-icon.svg" width="48" height="48" alt="Postman" />
 <br>Postman
 </td>
 </tr>

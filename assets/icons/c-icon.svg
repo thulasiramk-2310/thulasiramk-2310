@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 100 60" id="c-icon">
+  <defs>
+    <style>
+      @keyframes c-draw {
+        0% { stroke-dashoffset: 100; transform: rotate(32deg); }
+        40% { stroke-dashoffset: 0; transform: rotate(32deg); }
+        70% { stroke-dashoffset: 0; transform: rotate(392deg); }
+        90% { stroke-dashoffset: 0; transform: rotate(392deg); opacity: 1; }
+        100% { stroke-dashoffset: 0; transform: rotate(392deg); opacity: 0; }
+      }
+      .c-arc {
+        stroke: #659AD2;
+        stroke-width: 15;
+        stroke-dasharray: 100;
+        fill: transparent;
+        transform-origin: 50px 50px;
+        animation: c-draw 5s infinite;
+      }
+    </style>
+  </defs>
+  <circle class="c-arc" cx="50" cy="50" r="20"></circle>
+</svg>
