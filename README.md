@@ -3,44 +3,34 @@
   <img src="assets/nizho/header-light.svg" width="100%" alt="Thulasiram K. Software engineering student, building Nizho, a desktop Linux.">
 </picture>
 
-
 <p align="center">
-<strong>Software engineering student exploring AI/ML, cloud systems, and scalable applications.
-Building modern, fast, and real-world software experiences.<br>
-Always learning. Always building.</strong>
+  <a href="https://thulasiramk-2310.github.io/portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/thulasiram-k-60a864328/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://nizho-os.github.io/nizhoweb/">Nizho</a> &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=thulasiramk-2310&label=Profile%20views&color=0e8a5f&style=flat-square" alt="Profile views" align="center">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
-  <img src="assets/nizho/divider-light.svg" width="100%" alt="">
-</picture>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thulasiramk-2310&label=PROFILE+VIEWS&color=0e8a5f&style=flat-square" />
-</p>
-<p align="center">
-  <img src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif" width="100%" />
-</p>
+I'm a software engineering student. Most of my time goes into **Nizho**, a desktop Linux that starts with its privacy settings on. Around it I build backend and full-stack applications and work with cloud infrastructure, and I'm exploring AI/ML and distributed systems.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
   <img src="assets/nizho/divider-light.svg" width="100%" alt="">
 </picture>
 
-### 💡 About Me
-- Building backend systems & full-stack applications
-- Exploring AI/ML, distributed systems, and cloud infrastructure
-- Designing modern UI/UX and developer-focused experiences
-- Always shipping projects and experimenting with new tech
+## What I'm building
 
+| Project | What it is | Built with |
+|---|---|---|
+| **[Nizho](https://github.com/nizho-os/nizho)** | A desktop Linux with privacy settings on by default, updated as one signed image (bootc). Developer preview. | Rust, QML, Python |
+| **[ArkaOS](https://github.com/thulasiramk-2310/Arka)** | The project Nizho grew out of. | Rust, QML, Python |
+| **[VARA](https://github.com/thulasiramk-2310/vara)** | A transactional, content-addressed version control system. | Go, TypeScript |
 
-<!-- Section Divider -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
   <img src="assets/nizho/divider-light.svg" width="100%" alt="">
 </picture>
 
-
-### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> Language & Tools
+## Languages and tools
 
 <table align="center">
 <tr>
@@ -148,70 +138,29 @@ Always learning. Always building.</strong>
 </tr>
 </table>
 
-
-<!-- Section Divider -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
   <img src="assets/nizho/divider-light.svg" width="100%" alt="">
 </picture>
 
-### 📊 GitHub Insights
+## GitHub activity
 
 <p align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=thulasiramk-2310&hide_border=true&background=00000000&ring=3ad19a&fire=3ad19a&currStreakLabel=3ad19a&currStreakNum=f5f6f8&sideNums=f5f6f8&sideLabels=a8afba&dates=a8afba&stroke=2a2e35">
-  <img height="160" src="https://streak-stats.demolab.com/?user=thulasiramk-2310&hide_border=true&background=00000000&ring=0e8a5f&fire=0e8a5f&currStreakLabel=0e8a5f&currStreakNum=111317&sideNums=111317&sideLabels=4a505b&dates=4a505b&stroke=e3e6eb" alt="GitHub streak">
-</picture>
-
-</p
-
-<div align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thulasiramk-2310&show_icons=true&hide_border=true&bg_color=00000000&hide=issues&custom_title=GitHub%20stats&title_color=3ad19a&icon_color=3ad19a&text_color=a8afba&ring_color=3ad19a">
+    <img src="https://github-readme-stats.vercel.app/api?username=thulasiramk-2310&show_icons=true&hide_border=true&bg_color=00000000&hide=issues&custom_title=GitHub%20stats&title_color=0e8a5f&icon_color=0e8a5f&text_color=4a505b&ring_color=0e8a5f" width="49%" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=thulasiramk-2310&hide_border=true&background=00000000&ring=3ad19a&fire=3ad19a&currStreakLabel=3ad19a&currStreakNum=f5f6f8&sideNums=f5f6f8&sideLabels=a8afba&dates=a8afba&stroke=2a2e35">
+    <img src="https://streak-stats.demolab.com/?user=thulasiramk-2310&hide_border=true&background=00000000&ring=0e8a5f&fire=0e8a5f&currStreakLabel=0e8a5f&currStreakNum=111317&sideNums=111317&sideLabels=4a505b&dates=4a505b&stroke=e3e6eb" width="49%" alt="GitHub contribution streak">
+  </picture>
+</p>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thulasiramk-2310/thulasiramk-2310/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thulasiramk-2310/thulasiramk-2310/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/thulasiramk-2310/thulasiramk-2310/output/pacman-contribution-graph.svg">
-</picture>
-</div>
-
-
-<!-- Section Divider -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
-  <img src="assets/nizho/divider-light.svg" width="100%" alt="">
+  <img src="https://raw.githubusercontent.com/thulasiramk-2310/thulasiramk-2310/output/pacman-contribution-graph.svg" width="100%" alt="Contribution graph, played as a game of Pac-Man">
 </picture>
 
-### 🏆 ACHIEVEMENTS
-
-<div align="center">
-  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=thulasiramk-2310&show_icons=true&hide_border=true&bg_color=00000000&title_color=3ad19a&icon_color=3ad19a&text_color=a8afba">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thulasiramk-2310&show_icons=true&hide_border=true&bg_color=00000000&title_color=0e8a5f&icon_color=0e8a5f&text_color=4a505b" alt="GitHub stats">
-</picture>
-
-</div>
-
-<!-- Section Divider -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
-  <img src="assets/nizho/divider-light.svg" width="100%" alt="">
-</picture>
-
-### Projects
-- [Nizho OS](https://github.com/nizho-os): a desktop Linux with privacy settings on by default, on an immutable (bootc) base. Developer preview. Website: https://nizho-os.github.io/nizhoweb/
-
-<!-- Section Divider -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
-  <img src="assets/nizho/divider-light.svg" width="100%" alt="">
-</picture>
-
-### 🔗 Links
-<p align="center"> <a href="https://thulasiramk-2310.github.io/portfolio/" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /> </a>  <a href="https://www.linkedin.com/in/thulasiram-k-60a864328/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> </p>
-
-
-<!-- Section Divider -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nizho/divider-dark.svg">
   <img src="assets/nizho/divider-light.svg" width="100%" alt="">
